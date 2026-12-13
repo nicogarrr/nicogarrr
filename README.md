@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>AI Engineer · Data Scientist · Indoor Positioning (UWB + WiFi CSI)</b><br>
-  📍 Gijón, Asturias, Spain
+  Gijón, Asturias, Spain
 </p>
 
 <p align="center">
@@ -14,104 +14,59 @@
 
 ---
 
-### 👤 About me
+I build AI systems that have to work in the real world: multi-agent LLM workflows for clients, a personal assistant that runs around the clock, an investment research platform with auditable numbers, and indoor positioning hardware for places where GPS does not reach.
 
-- 🤖 **AI Engineer** (Nov 2024 - present): I build and deploy multi-agent LLM workflows for clients (LangChain, LangGraph, LangSmith, observability and evaluation), including AI-assisted machine-fault ticketing.
-- 🎓 **M.Sc. in Computer Engineering** @ EPI Gijón, University of Oviedo (2025 - 2026). Master's thesis: indoor positioning fusing UWB and WiFi CSI.
-- 📊 **B.Sc. in Data Science & Engineering** @ University of Oviedo (2021 - 2025). Thesis: UWB indoor tracking platform on ESP32 + DW3000.
-- 🛰️ **R&D @ University of Oviedo** (2025 - 2026): communications in infrastructure-less zones (lunar surface, caves) in an ESA context; UWB firmware.
-- ⚽ Off the keyboard: futsal and reading.
+My rule across all of it: **show the source, show the calculation, and say plainly what is not verified yet.**
 
----
+### Now building
 
-### 🚀 Featured projects
-
-| Project | What it does | Stack |
+| Project | What it is | Stack |
 | --- | --- | --- |
-| 📈 [**GerarAI**](https://github.com/nicogarrr/GerarAI) ([live app](https://gerarai.duckdns.org)) | Investment research OS: deterministic valuation engines with a calculation trace, versioned theses with audit, RAG knowledge library and strict source discipline (official / inferred / no data). 9,000+ tests with full CI. | Python 3.12 · FastAPI · Next.js 16 · Postgres · Redis |
-| 🧠 [**Asistenta**](https://github.com/nicogarrr/asistenta) | Always-on personal AI agent on Telegram: multi-day goals with human approval, persistent memory, computer use, voice, OCR, local web panel, TV and iPhone control. Runs on your own PC; free except the LLM key. | TypeScript · Node 24 · SQLite |
-| 📍 **Lazarillo** (master's thesis, private repo) | Indoor positioning fusing UWB ranging with WiFi CSI sensing: smart-home room zones (Home Assistant), elderly-care fall detection and indoor sports tracking, one ESP32 setup for all three. | ESP32 · DW3000 · C++ · Rust · MQTT |
-| 🛰️ [**UWB Indoor Localization (B.Sc. thesis)**](https://github.com/nicogarrr/TFG_UWB_Localization) | Real-time, cm-level indoor positioning with ESP32 anchors and tags over MQTT, built for futsal and other GPS-denied spaces. | C++ · ESP32 · MQTT |
+| 📈 [**GerarAI**](https://github.com/nicogarrr/GerarAI) ([live app](https://gerarai.duckdns.org)) | Investment research OS in Spanish: living theses that track bottlenecks and milestones with exact source quotes, a portfolio that reconciles to the cent, deterministic valuation with a calculation trace, Spanish tax reporting, and a research brain that answers with sources, confidence and risks. Research, not financial advice. | Python · FastAPI · Next.js · Postgres · Redis |
+| 🧠 [**Asistenta**](https://github.com/nicogarrr/asistenta) | Always-on personal AI agent: memory that crosses surfaces and actually gets applied, proactive briefings and goal tracking, voice, Telegram, computer use, multi-agent orchestration and safe approvals for sensitive actions. Open source, self-hosted, adapted to the person using it. | TypeScript · Node · SQLite |
+| 📍 **LazarilloOS** (private, master's thesis) | Two halves of one idea, caring for older people at home: a dead-simple Android kiosk for the elder (calls, medication, agenda, emergency button, family app) and indoor positioning fusing UWB ranging with WiFi CSI on ESP32 + DW3000. Honest status: research prototype, not yet validated on real hardware with real users. | Android · ESP32 · DW3000 · C++ · MQTT · Supabase |
+| 🛰️ [**UWB Indoor Localization**](https://github.com/nicogarrr/TFG_UWB_Localization) | B.Sc. thesis: real-time indoor positioning with ESP32 anchors and tags over MQTT, built for futsal and other GPS-denied spaces. | C++ · ESP32 · MQTT |
 | 🏠 [**scrapyrealestate**](https://github.com/nicogarrr/scrapyrealestate) | Telegram alerts for new listings on Spanish real-estate portals. | Python · Scrapy · Playwright · Docker |
 
 More in the [repositories tab](https://github.com/nicogarrr?tab=repositories).
 
----
+### How I work
 
-### 🧰 Tech stack
+- **Auditable by default:** deterministic engines where numbers matter, exact citations where claims matter, evals before shipping.
+- **Agents with guardrails:** human approval for sensitive actions, secrets the model never sees, budgets and observability per agent.
+- **End to end:** firmware on ESP32, backends, frontends, deploys and the boring reliability work in between.
+- **No smoke:** if it is inferred, it says inferred; if it is not validated, it says so.
 
-**Agentic AI & LLMs**
-<p>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Multi--agent_systems-8E75B2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/RAG-8E75B2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LLM_observability_&_evals-000000?style=for-the-badge"/>
-</p>
+### Tech stack
 
-**Languages & engineering**
-<p>
-  <img src="https://skillicons.dev/icons?i=python,ts,rust,cpp,c,csharp,dotnet,js,nodejs,react,nextjs,fastapi,flask,tailwind,postgres,redis,sqlite,sqlalchemy,docker,git,gitlab,githubactions,linux,playwright" />
-</p>
+**Agentic AI & LLMs** — LangChain · LangGraph · LangSmith · RAG · multi-agent systems · LLM observability & evals · OpenAI · Gemini
 
-**Data & ML**
-<p>
-  <img src="https://skillicons.dev/icons?i=sklearn,pytorch,tensorflow,matlab" /><br>
-  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/XGBoost-15B5B0?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/SHAP-000000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL_%2F_PL%2FSQL-4479A1?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-  <img src="https://img.shields.io/badge/ONNX_Runtime-005CED?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Scrapy-60A839?style=for-the-badge"/>
-</p>
+**Languages & engineering** — Python · TypeScript · Rust · C++ · C · C#/.NET · Node.js · React · Next.js · FastAPI · Flask · Tailwind · Postgres · Redis · SQLite · Docker · Git · GitHub Actions · Linux · Playwright
 
-**Embedded & positioning**
-<p>
-  <img src="https://skillicons.dev/icons?i=arduino,rabbitmq" /><br>
-  <img src="https://img.shields.io/badge/ESP32-000000?style=for-the-badge&logo=espressif&logoColor=white"/>
-  <img src="https://img.shields.io/badge/UWB_DW3000-000000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/WiFi_CSI-000000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FreeRTOS-4EA94B?style=for-the-badge"/>
-</p>
+**Data & ML** — scikit-learn · PyTorch · TensorFlow · pandas · XGBoost · SHAP · Power BI · Streamlit · SQL/PL/SQL · Hugging Face · ONNX Runtime · Scrapy · MATLAB
 
----
+**Embedded & positioning** — ESP32 · UWB DW3000 · WiFi CSI · MQTT · FreeRTOS · Arduino · RabbitMQ
 
-### 💼 Experience
+### Experience
 
 - 🤖 **AI Engineer** (Nov 2024 - present): multi-agent LLM workflows in production for clients; agent observability and evaluation; AI-assisted machine-fault ticketing.
-- 🛰️ **R&D Researcher · University of Oviedo** (2025 - 2026): communications in infrastructure-less zones (lunar surface, caves) with the European Space Agency context; UWB tracking firmware.
+- 🛰️ **R&D Researcher · University of Oviedo** (2025 - 2026): communications in infrastructure-less zones (lunar surface, caves) in an ESA context; UWB tracking firmware.
 - ⚡ **Student Employee · EDP España** (Oct 2024 - Nov 2024): data management. Beca Martín González del Valle.
 - 📊 **Data Scientist Intern · Merkle** (Jul 2023 - Aug 2023): data engineering and marketing strategy analytics.
 - 💻 **Student Intern · Merkle** (Jul 2022 - Aug 2022): data engineering.
 
-### 🎓 Education
+### Education
 
-- 🏫 **M.Sc. in Computer Engineering** · University of Oviedo, EPI Gijón (Sep 2025 - Dec 2026 expected)
-- 🏫 **B.Sc. in Data Science & Engineering** · University of Oviedo (2021 - 2025)
+- 🎓 **M.Sc. in Computer Engineering** · University of Oviedo, EPI Gijón (Sep 2025 - Dec 2026 expected). Thesis: indoor positioning fusing UWB and WiFi CSI.
+- 🎓 **B.Sc. in Data Science & Engineering** · University of Oviedo (2021 - 2025). Thesis: UWB indoor tracking platform on ESP32 + DW3000.
 
-### 🌐 Languages
+### Languages
 
-- **Spanish:** native
-- **English:** B2 (Cambridge certified), working towards C1
-- **German:** B2, in progress
+Spanish (native) · English B2, Cambridge certified, working towards C1 · German B2 in progress
 
 ---
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nicogarrr&theme=default" alt="GitHub profile summary" />
-</p>
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nicogarrr&theme=default" alt="Top languages by repo" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nicogarrr&theme=default" alt="GitHub stats" />
-</p>
-
-<p align="center">
+  ⚽ Off the keyboard: futsal and reading.<br>
   💬 Ask me about <b>multi-agent systems, LLM engineering, data products and UWB positioning</b>.
 </p>
