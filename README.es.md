@@ -1,8 +1,8 @@
 <h1 align="center">Nicolás Iglesias García</h1>
 
 <p align="center">
-  <b>Ingeniero de IA · Científico de datos · Posicionamiento en interiores (UWB + WiFi CSI)</b><br>
-  📍 Gijón, Asturias, España
+  <b>Ingeniero de IA · Científico de datos · Posicionamiento indoor (UWB + WiFi CSI)</b><br>
+  Gijón, Asturias, España
 </p>
 
 <p align="center">
@@ -14,104 +14,59 @@
 
 ---
 
-### 👤 Sobre mí
+Construyo sistemas de IA que tienen que funcionar en el mundo real: flujos multiagente con LLM para clientes, un asistente personal siempre encendido, una plataforma de investigación de inversión con cifras auditables y hardware de posicionamiento indoor para sitios donde no llega el GPS.
 
-- 🤖 **Ingeniero de IA** (nov 2024 - actualidad): construyo y despliego flujos multiagente con LLM para clientes (LangChain, LangGraph, LangSmith, observabilidad y evaluación), incluido ticketing de averías de maquinaria asistido por IA.
-- 🎓 **Máster en Ingeniería Informática** en la EPI Gijón, Universidad de Oviedo (2025 - 2026). TFM: posicionamiento en interiores fusionando UWB y WiFi CSI.
-- 📊 **Grado en Ciencia e Ingeniería de Datos** en la Universidad de Oviedo (2021 - 2025). TFG: plataforma de localización UWB en interiores con ESP32 + DW3000.
-- 🛰️ **I+D en la Universidad de Oviedo** (2025 - 2026): comunicaciones en zonas sin infraestructura (superficie lunar, cuevas) en contexto ESA; firmware UWB.
-- ⚽ Fuera del teclado: fútbol sala y lectura.
+Mi regla en todo: **enseñar la fuente, enseñar el cálculo y decir claramente qué no está verificado todavía.**
 
----
+### Construyendo ahora
 
-### 🚀 Proyectos destacados
-
-| Proyecto | Qué hace | Stack |
+| Proyecto | Qué es | Stack |
 | --- | --- | --- |
-| 📈 [**GerarAI**](https://github.com/nicogarrr/GerarAI) ([app en vivo](https://gerarai.duckdns.org)) | Sistema operativo de research de inversión: motores de valoración deterministas con traza de cálculo, tesis versionadas con auditoría, biblioteca de conocimiento RAG y disciplina estricta de fuentes (oficial / inferido / sin datos). Más de 9.000 pruebas con CI completo. | Python 3.12 · FastAPI · Next.js 16 · Postgres · Redis |
-| 🧠 [**Asistenta**](https://github.com/nicogarrr/asistenta) | Agente personal de IA siempre activo en Telegram: objetivos de varios días con aprobación humana, memoria persistente, uso del ordenador, voz, OCR, panel web local, control de la tele y del iPhone. Corre en tu propio PC; gratis salvo la clave del modelo. | TypeScript · Node 24 · SQLite |
-| 📍 **Lazarillo** (TFM, repo privado) | Posicionamiento en interiores fusionando ranging UWB con sensado WiFi CSI: zonas por habitación para el hogar (Home Assistant), detección de caídas para mayores y seguimiento deportivo en pista indoor, todo sobre el mismo montaje ESP32. | ESP32 · DW3000 · C++ · Rust · MQTT |
-| 🛰️ [**Localización UWB en interiores (TFG)**](https://github.com/nicogarrr/TFG_UWB_Localization) | Posicionamiento en tiempo real con precisión de centímetros usando anclas y tags ESP32 sobre MQTT, pensado para fútbol sala y espacios sin GPS. | C++ · ESP32 · MQTT |
-| 🏠 [**scrapyrealestate**](https://github.com/nicogarrr/scrapyrealestate) | Avisos por Telegram de viviendas nuevas en portales inmobiliarios españoles. | Python · Scrapy · Playwright · Docker |
+| 📈 [**GerarAI**](https://github.com/nicogarrr/GerarAI) ([app en vivo](https://gerarai.duckdns.org)) | Sistema operativo de investigación de inversión en español: tesis vivas que siguen cuellos de botella e hitos con cita exacta de la fuente, cartera que cuadra al céntimo, valoración determinista con traza de cálculo, fiscalidad española y un cerebro de investigación que responde con fuentes, confianza y riesgos. Investigación, no asesoramiento financiero. | Python · FastAPI · Next.js · Postgres · Redis |
+| 🧠 [**Asistenta**](https://github.com/nicogarrr/asistenta) | Agente personal de IA siempre encendido: memoria que cruza superficies y se aplica de verdad, briefings proactivos y seguimiento de objetivos, voz, Telegram, uso de ordenador, orquestación multiagente y aprobaciones seguras para acciones sensibles. Código abierto, autoalojado y adaptado a la persona que lo usa. | TypeScript · Node · SQLite |
+| 📍 **LazarilloOS** (privado, trabajo fin de máster) | Dos mitades de una misma idea, cuidar a personas mayores en casa: un kiosco Android simplísimo para el mayor (llamadas, medicación, agenda, botón de emergencia, app de familia) y posicionamiento indoor fusionando UWB con WiFi CSI en ESP32 + DW3000. Estado honesto: prototipo de investigación, aún sin validar en hardware real con usuarios reales. | Android · ESP32 · DW3000 · C++ · MQTT · Supabase |
+| 🛰️ [**UWB Indoor Localization**](https://github.com/nicogarrr/TFG_UWB_Localization) | Trabajo fin de grado: posicionamiento indoor en tiempo real con anclas y tags ESP32 por MQTT, pensado para fútbol sala y otros espacios sin GPS. | C++ · ESP32 · MQTT |
+| 🏠 [**scrapyrealestate**](https://github.com/nicogarrr/scrapyrealestate) | Alertas por Telegram de anuncios nuevos en portales inmobiliarios españoles. | Python · Scrapy · Playwright · Docker |
 
 Más en la [pestaña de repositorios](https://github.com/nicogarrr?tab=repositories).
 
----
+### Cómo trabajo
 
-### 🧰 Stack tecnológico
+- **Auditable por defecto:** motores deterministas donde importan las cifras, citas exactas donde importan las afirmaciones, evals antes de publicar.
+- **Agentes con barandillas:** aprobación humana para lo sensible, secretos que el modelo nunca ve, presupuestos y observabilidad por agente.
+- **De principio a fin:** firmware en ESP32, backends, frontends, despliegues y el trabajo aburrido de fiabilidad entre medias.
+- **Sin humo:** si es inferido, dice inferido; si no está validado, lo dice.
 
-**IA agéntica y LLMs**
-<p>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Sistemas_multiagente-8E75B2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/RAG-8E75B2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Observabilidad_y_evals_de_LLM-000000?style=for-the-badge"/>
-</p>
+### Stack técnico
 
-**Lenguajes e ingeniería**
-<p>
-  <img src="https://skillicons.dev/icons?i=python,ts,rust,cpp,c,csharp,dotnet,js,nodejs,react,nextjs,fastapi,flask,tailwind,postgres,redis,sqlite,sqlalchemy,docker,git,gitlab,githubactions,linux,playwright" />
-</p>
+**IA agéntica y LLM** — LangChain · LangGraph · LangSmith · RAG · sistemas multiagente · observabilidad y evals de LLM · OpenAI · Gemini
 
-**Datos y ML**
-<p>
-  <img src="https://skillicons.dev/icons?i=sklearn,pytorch,tensorflow,matlab" /><br>
-  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/XGBoost-15B5B0?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/SHAP-000000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL_%2F_PL%2FSQL-4479A1?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-  <img src="https://img.shields.io/badge/ONNX_Runtime-005CED?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Scrapy-60A839?style=for-the-badge"/>
-</p>
+**Lenguajes e ingeniería** — Python · TypeScript · Rust · C++ · C · C#/.NET · Node.js · React · Next.js · FastAPI · Flask · Tailwind · Postgres · Redis · SQLite · Docker · Git · GitHub Actions · Linux · Playwright
 
-**Empotrados y posicionamiento**
-<p>
-  <img src="https://skillicons.dev/icons?i=arduino,rabbitmq" /><br>
-  <img src="https://img.shields.io/badge/ESP32-000000?style=for-the-badge&logo=espressif&logoColor=white"/>
-  <img src="https://img.shields.io/badge/UWB_DW3000-000000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/WiFi_CSI-000000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FreeRTOS-4EA94B?style=for-the-badge"/>
-</p>
+**Datos y ML** — scikit-learn · PyTorch · TensorFlow · pandas · XGBoost · SHAP · Power BI · Streamlit · SQL/PL/SQL · Hugging Face · ONNX Runtime · Scrapy · MATLAB
 
----
+**Embebido y posicionamiento** — ESP32 · UWB DW3000 · WiFi CSI · MQTT · FreeRTOS · Arduino · RabbitMQ
 
-### 💼 Experiencia
+### Experiencia
 
-- 🤖 **Ingeniero de IA** (nov 2024 - actualidad): flujos multiagente con LLM en producción para clientes; observabilidad y evaluación de agentes; ticketing de averías de maquinaria asistido por IA.
-- 🛰️ **Investigador I+D · Universidad de Oviedo** (2025 - 2026): comunicaciones en zonas sin infraestructura (superficie lunar, cuevas) en contexto de la Agencia Espacial Europea; firmware de localización UWB.
-- ⚡ **Estudiante en prácticas · EDP España** (oct 2024 - nov 2024): gestión de datos. Beca Martín González del Valle.
-- 📊 **Data Scientist Intern · Merkle** (jul 2023 - ago 2023): ingeniería de datos y analítica de estrategia de marketing.
-- 💻 **Student Intern · Merkle** (jul 2022 - ago 2022): ingeniería de datos.
+- 🤖 **Ingeniero de IA** (nov 2024 - actualidad): flujos multiagente con LLM en producción para clientes; observabilidad y evaluación de agentes; ticketing de averías asistido por IA.
+- 🛰️ **Investigador I+D · Universidad de Oviedo** (2025 - 2026): comunicaciones en zonas sin infraestructura (superficie lunar, cuevas) en contexto ESA; firmware de seguimiento UWB.
+- ⚡ **Estudiante empleado · EDP España** (oct 2024 - nov 2024): gestión de datos. Beca Martín González del Valle.
+- 📊 **Prácticas de ciencia de datos · Merkle** (jul 2023 - ago 2023): ingeniería de datos y analítica de estrategia de marketing.
+- 💻 **Prácticas de estudiante · Merkle** (jul 2022 - ago 2022): ingeniería de datos.
 
-### 🎓 Formación
+### Formación
 
-- 🏫 **Máster en Ingeniería Informática** · Universidad de Oviedo, EPI Gijón (sep 2025 - dic 2026 previsto)
-- 🏫 **Grado en Ciencia e Ingeniería de Datos** · Universidad de Oviedo (2021 - 2025)
+- 🎓 **Máster en Ingeniería Informática** · Universidad de Oviedo, EPI Gijón (sep 2025 - dic 2026 previsto). Tesis: posicionamiento indoor fusionando UWB y WiFi CSI.
+- 🎓 **Grado en Ciencia e Ingeniería de Datos** · Universidad de Oviedo (2021 - 2025). Tesis: plataforma de seguimiento indoor UWB en ESP32 + DW3000.
 
-### 🌐 Idiomas
+### Idiomas
 
-- **Español:** nativo
-- **Inglés:** B2 (certificado Cambridge), avanzando hacia C1
-- **Alemán:** B2, en curso
+Español (nativo) · Inglés B2, certificado Cambridge, camino del C1 · Alemán B2 en curso
 
 ---
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nicogarrr&theme=default" alt="GitHub profile summary" />
-</p>
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nicogarrr&theme=default" alt="Top languages by repo" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nicogarrr&theme=default" alt="GitHub stats" />
-</p>
-
-<p align="center">
-  💬 Pregúntame sobre <b>sistemas multiagente, ingeniería de LLM, productos de datos y posicionamiento UWB</b>.
+  ⚽ Fuera del teclado: fútbol sala y lectura.<br>
+  💬 Pregúntame por <b>sistemas multiagente, ingeniería LLM, productos de datos y posicionamiento UWB</b>.
 </p>
