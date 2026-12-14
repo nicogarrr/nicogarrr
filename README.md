@@ -1,7 +1,7 @@
 <h1 align="center">Nicolás Iglesias García</h1>
 
 <p align="center">
-  <b>AI Engineer · Data Scientist · Indoor Positioning (UWB + WiFi CSI)</b><br>
+  <b>AI Engineer · Computer Engineer · Data Scientist · Indoor Positioning (UWB + WiFi CSI)</b><br>
   Gijón, Asturias, Spain
 </p>
 
@@ -24,7 +24,7 @@ My rule across all of it: **show the source, show the calculation, and say plain
 | --- | --- | --- |
 | 📈 [**GerarAI**](https://github.com/nicogarrr/GerarAI) ([live app](https://gerarai.duckdns.org)) | Investment research OS in Spanish: living theses that track bottlenecks and milestones with exact source quotes, a portfolio that reconciles to the cent, deterministic valuation with a calculation trace, Spanish tax reporting, and a research brain that answers with sources, confidence and risks. Research, not financial advice. | Python · FastAPI · Next.js · Postgres · Redis |
 | 🧠 [**Asistenta**](https://github.com/nicogarrr/asistenta) | Always-on personal AI agent: memory that crosses surfaces and actually gets applied, proactive briefings and goal tracking, voice, Telegram, computer use, multi-agent orchestration and safe approvals for sensitive actions. Open source, self-hosted, adapted to the person using it. | TypeScript · Node · SQLite |
-| 📍 **LazarilloOS** (private, master's thesis) | Two halves of one idea, caring for older people at home: a dead-simple Android kiosk for the elder (calls, medication, agenda, emergency button, family app) and indoor positioning fusing UWB ranging with WiFi CSI on ESP32 + DW3000. Honest status: research prototype, not yet validated on real hardware with real users. | Android · ESP32 · DW3000 · C++ · MQTT · Supabase |
+| 📍 [**LazarilloOS**](https://github.com/nicogarrr/lazarillo) (master's thesis) | Two halves of one idea, caring for older people at home: a dead-simple Android kiosk for the elder (calls, medication, agenda, emergency button, family app) and indoor positioning fusing UWB ranging with WiFi CSI on ESP32 + DW3000. Honest status: research prototype, not yet validated on real hardware with real users. | Android · ESP32 · DW3000 · C++ · MQTT · Supabase |
 | 🛰️ [**UWB Indoor Localization**](https://github.com/nicogarrr/TFG_UWB_Localization) | B.Sc. thesis: real-time indoor positioning with ESP32 anchors and tags over MQTT, built for futsal and other GPS-denied spaces. | C++ · ESP32 · MQTT |
 | 🏠 [**scrapyrealestate**](https://github.com/nicogarrr/scrapyrealestate) | Telegram alerts for new listings on Spanish real-estate portals. | Python · Scrapy · Playwright · Docker |
 
@@ -57,7 +57,7 @@ More in the [repositories tab](https://github.com/nicogarrr?tab=repositories).
 
 ### Education
 
-- 🎓 **M.Sc. in Computer Engineering** · University of Oviedo, EPI Gijón (Sep 2025 - Dec 2026 expected). Thesis: indoor positioning fusing UWB and WiFi CSI.
+- 🎓 **M.Sc. in Computer Engineering** · University of Oviedo, EPI Gijón (Sep 2025 - Dec 2026). Thesis: indoor positioning fusing UWB and WiFi CSI.
 - 🎓 **B.Sc. in Data Science & Engineering** · University of Oviedo (2021 - 2025). Thesis: UWB indoor tracking platform on ESP32 + DW3000.
 
 ### Languages
