@@ -10,7 +10,7 @@
   <a href="mailto:nicoiglesiasgarcia10@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-<p align="center">🇬🇧 <a href="README.md">English version</a></p>
+<p align="center"><a href="https://nicogarrr.github.io/">Portfolio profesional</a> · 🇬🇧 <a href="README.md">English version</a></p>
 
 ---
 
@@ -18,17 +18,22 @@ Construyo sistemas de IA que tienen que funcionar en el mundo real: flujos multi
 
 Mi regla en todo: **enseñar la fuente, enseñar el cálculo y decir claramente qué no está verificado todavía.**
 
-### Construyendo ahora
+### Proyectos destacados
 
-| Proyecto | Qué es | Stack |
-| --- | --- | --- |
-| 📈 [**GerarAI**](https://github.com/nicogarrr/GerarAI) ([app en vivo](https://gerarai.duckdns.org)) | Sistema operativo de investigación de inversión en español: tesis vivas que siguen cuellos de botella e hitos con cita exacta de la fuente, cartera que cuadra al céntimo, valoración determinista con traza de cálculo, fiscalidad española y un cerebro de investigación que responde con fuentes, confianza y riesgos. Investigación, no asesoramiento financiero. | Python · FastAPI · Next.js · Postgres · Redis |
-| 🧠 [**Asistenta**](https://github.com/nicogarrr/asistenta) | Agente personal de IA siempre encendido: memoria que cruza superficies y se aplica de verdad, briefings proactivos y seguimiento de objetivos, voz, Telegram, uso de ordenador, orquestación multiagente y aprobaciones seguras para acciones sensibles. Código abierto, autoalojado y adaptado a la persona que lo usa. | TypeScript · Node · SQLite |
-| 📍 [**LazarilloOS**](https://github.com/nicogarrr/lazarillo) (trabajo fin de máster) | Dos mitades de una misma idea, cuidar a personas mayores en casa: un kiosco Android simplísimo para el mayor (llamadas, medicación, agenda, botón de emergencia, app de familia) y posicionamiento indoor fusionando UWB con WiFi CSI en ESP32 + DW3000. Estado honesto: prototipo de investigación, aún sin validar en hardware real con usuarios reales. | Android · ESP32 · DW3000 · C++ · MQTT · Supabase |
-| 🛰️ [**UWB Indoor Localization**](https://github.com/nicogarrr/TFG_UWB_Localization) | Trabajo fin de grado: posicionamiento indoor en tiempo real con anclas y tags ESP32 por MQTT, pensado para fútbol sala y otros espacios sin GPS. | C++ · ESP32 · MQTT |
-| 🏠 [**scrapyrealestate**](https://github.com/nicogarrr/scrapyrealestate) | Alertas por Telegram de anuncios nuevos en portales inmobiliarios españoles. | Python · Scrapy · Playwright · Docker |
+| Proyecto | Qué es |
+| --- | --- |
+| [**GerarAI**](https://github.com/nicogarrr/GerarAI) | Investigación de inversión en español, con tesis enlazadas a sus fuentes, valoraciones trazables y seguimiento de cartera. Investigación, no asesoramiento financiero. |
+| [**Asistenta**](https://github.com/nicogarrr/asistenta) | Asistente personal de IA autoalojado, con voz, Telegram y manejo del ordenador. En desarrollo. |
+| [**Lazarillo**](https://github.com/nicogarrr/lazarillo) | Apps Android para personas mayores y sus familias, con localización interior experimental. En validación. |
+| [**UWB Indoor Localization**](https://github.com/nicogarrr/TFG_UWB_Localization) | Mi trabajo de fin de grado: localización interior en tiempo real con ESP32 y UWB, pensada para fútbol sala y otros espacios sin GPS. |
 
-Más en la [pestaña de repositorios](https://github.com/nicogarrr?tab=repositories).
+[App de GerarAI](https://gerarai.duckdns.org)
+
+### Forks y contribuciones
+
+Mis forks de [openGym](https://github.com/nicogarrr/opengym), un registro de entrenamientos autoalojado, y de [scrapyrealestate](https://github.com/nicogarrr/scrapyrealestate), que envía avisos de vivienda por Telegram.
+
+[Ver todos los repositorios](https://github.com/nicogarrr?tab=repositories).
 
 ### Cómo trabajo
 
