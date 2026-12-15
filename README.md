@@ -10,7 +10,7 @@
   <a href="mailto:nicoiglesiasgarcia10@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-<p align="center">🇪🇸 <a href="README.es.md">Versión en español</a></p>
+<p align="center"><a href="https://nicogarrr.github.io/">Portfolio</a> · 🇪🇸 <a href="README.es.md">Versión en español</a></p>
 
 ---
 
@@ -18,17 +18,22 @@ I build AI systems that have to work in the real world: multi-agent LLM workflow
 
 My rule across all of it: **show the source, show the calculation, and say plainly what is not verified yet.**
 
-### Now building
+### Featured projects
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| 📈 [**GerarAI**](https://github.com/nicogarrr/GerarAI) ([live app](https://gerarai.duckdns.org)) | Investment research OS in Spanish: living theses that track bottlenecks and milestones with exact source quotes, a portfolio that reconciles to the cent, deterministic valuation with a calculation trace, Spanish tax reporting, and a research brain that answers with sources, confidence and risks. Research, not financial advice. | Python · FastAPI · Next.js · Postgres · Redis |
-| 🧠 [**Asistenta**](https://github.com/nicogarrr/asistenta) | Always-on personal AI agent: memory that crosses surfaces and actually gets applied, proactive briefings and goal tracking, voice, Telegram, computer use, multi-agent orchestration and safe approvals for sensitive actions. Open source, self-hosted, adapted to the person using it. | TypeScript · Node · SQLite |
-| 📍 [**LazarilloOS**](https://github.com/nicogarrr/lazarillo) (master's thesis) | Two halves of one idea, caring for older people at home: a dead-simple Android kiosk for the elder (calls, medication, agenda, emergency button, family app) and indoor positioning fusing UWB ranging with WiFi CSI on ESP32 + DW3000. Honest status: research prototype, not yet validated on real hardware with real users. | Android · ESP32 · DW3000 · C++ · MQTT · Supabase |
-| 🛰️ [**UWB Indoor Localization**](https://github.com/nicogarrr/TFG_UWB_Localization) | B.Sc. thesis: real-time indoor positioning with ESP32 anchors and tags over MQTT, built for futsal and other GPS-denied spaces. | C++ · ESP32 · MQTT |
-| 🏠 [**scrapyrealestate**](https://github.com/nicogarrr/scrapyrealestate) | Telegram alerts for new listings on Spanish real-estate portals. | Python · Scrapy · Playwright · Docker |
+| Project | What it is |
+| --- | --- |
+| [**GerarAI**](https://github.com/nicogarrr/GerarAI) | Investment research in Spanish, with source-linked theses, traceable valuations and portfolio tracking. Research, not financial advice. |
+| [**Asistenta**](https://github.com/nicogarrr/asistenta) | Self-hosted personal AI assistant with voice, Telegram and computer use. In development. |
+| [**Lazarillo**](https://github.com/nicogarrr/lazarillo) | Android apps for older adults and their families, with experimental indoor positioning. In validation. |
+| [**UWB Indoor Localization**](https://github.com/nicogarrr/TFG_UWB_Localization) | My undergraduate thesis: real-time indoor positioning with ESP32 and UWB, designed for futsal and other spaces without GPS. |
 
-More in the [repositories tab](https://github.com/nicogarrr?tab=repositories).
+[GerarAI live app](https://gerarai.duckdns.org)
+
+### Forks and contributions
+
+My forks of [openGym](https://github.com/nicogarrr/opengym), a self-hosted workout tracker, and [scrapyrealestate](https://github.com/nicogarrr/scrapyrealestate), a Telegram alert tool for Spanish property listings.
+
+[Browse all repositories](https://github.com/nicogarrr?tab=repositories).
 
 ### How I work
 
